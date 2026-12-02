@@ -8,7 +8,7 @@ Marin Unzipper follows the [MarinOS security standard](https://github.com/marinc
 
 ## Files
 
-- `index.html` - MarinOS shell web components (`marin-os-banner`, `marin-app-header`, `marin-app-info`, `marin-app-footer`, `marin-app-feedback`), ZIP extraction form, file list table, and download controls.
+- `index.html` - MarinOS shell web components (`marin-os-banner`, `marin-app-header`, `marin-app-info`, `marin-app-footer`), ZIP extraction form, file list table, and download controls.
 - `assets/app.css` - App-specific styles.
 - `assets/app.js` - File selection, full-page drag-and-drop, password handling, ZIP decryption/extraction, progress, cancellation, individual file downloads, and unencrypted ZIP repackaging.
 - `assets/vendor/zip.js/zip-native.min.js` - Official vendored zip.js native browser build.
